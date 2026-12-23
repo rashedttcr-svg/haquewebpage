@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ডিজিটাল টুলস গাইড — Meet, Zoom ও Google Drive</title>
+  <link href="https://fonts.maateen.me/nikosh/font.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header id="siteHeader"></header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <span class="hero-pill">✨ ইন্টারঅ্যাক্টিভ বাংলা লার্নিং পোর্টাল</span>
+          <h1>Google Meet, Zoom ও Google Drive শিখুন সহজে!</h1>
+          <p>আলাদা আলাদা পেজ, ইন্টারঅ্যাক্টিভ ট্যাব, লাইভ সিমুলেটর, তুলনামূলক টেবিল এবং কুইজের মাধ্যমে অনলাইন মিটিং ও ক্লাউড স্টোরেজ ব্যবহারে দক্ষ হয়ে উঠুন।</p>
+          <div class="hero-btns">
+            <a href="meet-zoom.html" class="btn btn-white">📹 Meet ও Zoom শুরু করুন</a>
+            <a href="google-drive.html" class="btn btn-ghost">☁️ Google Drive শিখুন</a>
+            <a href="quiz.html" class="btn btn-ghost">🎯 কুইজ দিন</a>
+          </div>
+        </div>
+        <div class="hero-stats">
+          <h3><span>📊 আপনার অগ্রগতি</span><span id="heroPctBadge" class="badge badge-done">০%</span></h3>
+          <div class="stat-grid">
+            <div class="stat-box">
+              <div class="stat-val" id="statMz">০/৭</div>
+              <div class="stat-lbl">Meet ও Zoom ধাপ</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-val" id="statGd">০/৮</div>
+              <div class="stat-lbl">Google Drive ধাপ</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-val" id="statQuiz">০/২</div>
+              <div class="stat-lbl">প্রধান কুইজ সম্পন্ন</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-val" id="statMarks">০</div>
+              <div class="stat-lbl">সংরক্ষিত বুকমার্ক</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Separate Pages Cards -->
+    <section class="cards-grid">
+      <article class="module-card" style="--accent:linear-gradient(90deg,#00832d,#2D8CFF);--accent-soft:var(--meet-soft);">
+        <div class="mc-top">
+          <div class="mc-icon">📹</div>
+          <span class="badge badge-meet" id="cardMzBadge">০%</span>
+        </div>
+        <h3>Google Meet ও Zoom টিউটোরিয়াল</h3>
+        <p>দুটি জনপ্রিয় ভিডিও কনফারেন্সিং প্ল্যাটফর্মে মিটিং শুরু, ফিচার ব্যবহার, তুলনা এবং সুবিধা-অসুবিধা শিখুন।</p>
+        <div class="progress-bar"><div class="progress-fill" id="cardMzBar"></div></div>
+        <div class="mc-meta"><span>৭টি ধাপ • তুলনা • কুইজ</span><a href="meet-zoom.html" class="btn btn-primary btn-sm">পেজে যান →</a></div>
+      </article>
+
+      <article class="module-card" style="--accent:linear-gradient(90deg,#1a73e8,#34a853);--accent-soft:var(--primary-soft);">
+        <div class="mc-top">
+          <div class="mc-icon">☁️</div>
+          <span class="badge badge-drive" id="cardGdBadge">০%</span>
+        </div>
+        <h3>Google Drive টিউটোরিয়াল</h3>
+        <p>ফাইল আপলোড, শেয়ার, ফোল্ডার, সার্চ, Trash থেকে File Restore এবং Offline Access শিখুন ও অনুশীলন করুন।</p>
+        <div class="progress-bar"><div class="progress-fill" id="cardGdBar"></div></div>
+        <div class="mc-meta"><span>৮টি ধাপ • সিমুলেটর • কুইজ</span><a href="google-drive.html" class="btn btn-primary btn-sm">পেজে যান →</a></div>
+      </article>
+
+      <article class="module-card" style="--accent:linear-gradient(90deg,#2D8CFF,#fbbc04);--accent-soft:var(--zoom-soft);">
+        <div class="mc-top">
+          <div class="mc-icon">📊</div>
+          <span class="badge badge-zoom">তুলনা</span>
+        </div>
+        <h3>তুলনা ও সিদ্ধান্ত সহায়ক</h3>
+        <p>ফিল্টারযোগ্য তুলনামূলক টেবিল, সুবিধা-অসুবিধা এবং ৩ প্রশ্নের ইন্টারঅ্যাক্টিভ টুল ফাইন্ডার ব্যবহার করুন।</p>
+        <div class="mc-meta"><span>১২টি বৈশিষ্ট্য • Finder</span><a href="compare.html" class="btn btn-outline btn-sm">তুলনা দেখুন →</a></div>
+      </article>
+
+      <article class="module-card" style="--accent:linear-gradient(90deg,#34a853,#ea4335);--accent-soft:var(--secondary-soft);">
+        <div class="mc-top">
+          <div class="mc-icon">🎯</div>
+          <span class="badge badge-done" id="cardQuizBadge">১৫টি প্রশ্ন</span>
+        </div>
+        <h3>কুইজ হাব ও সার্টিফিকেট</h3>
+        <p>Meet & Zoom, Google Drive ও মিশ্র চ্যালেঞ্জ কুইজ দিয়ে নিজের দক্ষতা যাচাই করুন ও সার্টিফিকেট নিন।</p>
+        <div class="mc-meta"><span>স্কোর ট্র্যাকার • প্রিন্ট সার্টিফিকেট</span><a href="quiz.html" class="btn btn-outline btn-sm">কুইজ শুরু →</a></div>
+      </article>
+    </section>
+
+    <!-- Interactive Tabs on Home Page -->
+    <section id="homeTabs">
+      <div class="tabs-bar">
+        <button class="tab-btn active" data-tab="overview-meet">🟢 Meet ও Zoom সারসংক্ষেপ</button>
+        <button class="tab-btn" data-tab="overview-drive">☁️ Google Drive সারসংক্ষেপ</button>
+        <button class="tab-btn" data-tab="bookmarks">⭐ বুকমার্কসমূহ</button>
+        <button class="tab-btn" data-tab="faq">❓ দ্রুত প্রশ্নোত্তর</button>
+      </div>
+
+      <div class="tab-panel active" id="panel-overview-meet">
+        <div class="card">
+          <h2>ভিডিও কনফারেন্সিং-এর দ্রুত পরিচিতি</h2>
+          <div class="pc-grid">
+            <div class="pc-card pros" style="border-color:#00832d;background:var(--meet-soft);">
+              <h4 style="color:var(--meet);">🟢 Google Meet</h4>
+              <ul>
+                <li>ব্রাউজারেই চলে — ইনস্টলেশন লাগে না</li>
+                <li>ফ্রি গ্রুপ মিটিং ৬০ মিনিট (১০০ জন)</li>
+                <li>Gmail, Calendar, Drive-এর সাথে সেরা সিঙ্ক</li>
+                <li>লাইভ ক্যাপশন ফ্রি</li>
+              </ul>
+              <div style="margin-top:12px;"><a href="meet-zoom.html?tab=meet" class="btn btn-sm btn-success">Meet ট্যাবে যান →</a></div>
+            </div>
+            <div class="pc-card pros" style="border-color:#2D8CFF;background:var(--zoom-soft);">
+              <h4 style="color:var(--zoom);">🔵 Zoom</h4>
+              <ul>
+                <li>ফ্রি-তেই লোকাল রেকর্ডিং ও ব্রেকআউট রুম</li>
+                <li>ফ্রি গ্রুপ মিটিং ৪০ মিনিট (১০০ জন)</li>
+                <li>হোয়াইটবোর্ড, অ্যানোটেশন ও ভার্চুয়াল ব্যাকগ্রাউন্ড</li>
+                <li>ওয়েবিনার ও বড় ইভেন্টে জনপ্রিয়</li>
+              </ul>
+              <div style="margin-top:12px;"><a href="meet-zoom.html?tab=zoom" class="btn btn-sm btn-primary">Zoom ট্যাবে যান →</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="panel-overview-drive">
+        <div class="card">
+          <h2>Google Drive-এর প্রধান কাজগুলো এক নজরে</h2>
+          <div class="finder-grid">
+            <a class="finder-opt" href="google-drive.html?step=upload">⬆️ <strong>ফাইল আপলোড</strong><div style="font-size:.86rem;color:var(--muted);">+ New বাটন দিয়ে ফাইল বা ফোল্ডার রাখুন</div></a>
+            <a class="finder-opt" href="google-drive.html?step=share">🔗 <strong>ফাইল শেয়ার</strong><div style="font-size:.86rem;color:var(--muted);">Viewer, Commenter বা Editor অনুমতি দিন</div></a>
+            <a class="finder-opt" href="google-drive.html?step=restore">♻️ <strong>File Restore</strong><div style="font-size:.86rem;color:var(--muted);">৩০ দিনের মধ্যে Trash থেকে ফিরিয়ে আনুন</div></a>
+            <a class="finder-opt" href="google-drive.html?step=offline">📴 <strong>Offline Access</strong><div style="font-size:.86rem;color:var(--muted);">ইন্টারনেট ছাড়াই Docs, Sheets, Slides দেখুন</div></a>
+          </div>
+          <div class="tip">💡 হাতে-কলমে শিখতে <a href="google-drive.html?tab=simulator"><strong>Google Drive ইন্টারঅ্যাক্টিভ সিমুলেটর</strong></a> ব্যবহার করে দেখুন!</div>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="panel-bookmarks">
+        <div class="card" id="bookmarksBox"></div>
+      </div>
+
+      <div class="tab-panel" id="panel-faq">
+        <div class="card">
+          <h2>সচরাচর জিজ্ঞাসিত প্রশ্ন</h2>
+          <div class="accordion-item open">
+            <button class="accordion-head">১. দ্রুত কোনো টপিক খুঁজে পাবো কীভাবে? <span>▾</span></button>
+            <div class="accordion-body">ওপরের ডানদিকের 🔍 সার্চ আইকনে ক্লিক করুন অথবা কীবোর্ডে <kbd>Ctrl + K</kbd> চাপুন। যেকোনো বাংলা বা ইংরেজি শব্দ লিখে সার্চ করলেই সরাসরি সেই পেজ/ধাপে চলে যেতে পারবেন।</div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-head">২. আমার অগ্রগতি ও কুইজের স্কোর কি সংরক্ষিত থাকবে? <span>▾</span></button>
+            <div class="accordion-body">হ্যাঁ! আপনার ব্রাউজারের <code>localStorage</code>-এ সব অগ্রগতি, কুইজের সেরা স্কোর, বুকমার্ক এবং ডার্ক/লাইট মোড স্বয়ংক্রিয়ভাবে সংরক্ষিত থাকে।</div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-head">৩. ৪০ মিনিটের বেশি ফ্রি গ্রুপ মিটিং করতে কোনটি ভালো? <span>▾</span></button>
+            <div class="accordion-body">Google Meet ভালো, কারণ এর ফ্রি প্ল্যানে গ্রুপ মিটিং ৬০ মিনিট পর্যন্ত চলে। আর Zoom-এ ফ্রি গ্রুপ মিটিং ৪০ মিনিটে বন্ধ হয়ে যায়।</div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-head">৪. Google Drive-এ ডিলিট করা ফাইল কত দিন পর্যন্ত রিস্টোর করা যায়? <span>▾</span></button>
+            <div class="accordion-body">Trash-এ থাকা ফাইল ৩০ দিন পর্যন্ত পুনরুদ্ধার (Restore) করা যায়। ৩০ দিন পর সেটি স্থায়ীভাবে মুছে যায়।</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="siteFooter"></footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script>
+    DTT.renderLayout('home');
+    const stats = DTT.getOverallStats();
+    document.getElementById('heroPctBadge').textContent = DTT.toBn(stats.pct) + '%';
+    document.getElementById('statMz').textContent = `${DTT.toBn(stats.mzDone)}/${DTT.toBn(stats.mzTotal)}`;
+    document.getElementById('statGd').textContent = `${DTT.toBn(stats.gdDone)}/${DTT.toBn(stats.gdTotal)}`;
+    document.getElementById('statQuiz').textContent = `${DTT.toBn([stats.scores.meetZoom, stats.scores.drive].filter(x => x != null).length)}/২`;
+    document.getElementById('statMarks').textContent = DTT.toBn(stats.bookmarks.length);
+
+    document.getElementById('cardMzBadge').textContent = DTT.toBn(stats.mzPct) + '%';
+    document.getElementById('cardMzBar').style.width = stats.mzPct + '%';
+    document.getElementById('cardGdBadge').textContent = DTT.toBn(stats.gdPct) + '%';
+    document.getElementById('cardGdBar').style.width = stats.gdPct + '%';
+
+    // Bookmarks tab
+    const bmBox = document.getElementById('bookmarksBox');
+    if (!stats.bookmarks.length) {
+      bmBox.innerHTML = '<h2>⭐ সংরক্ষিত বুকমার্ক</h2><p style="color:var(--muted);">আপনি এখনো কোনো ধাপ বুকমার্ক করেননি। যেকোনো টিউটোরিয়াল ধাপের ওপরের <strong>☆ বুকমার্ক</strong> বাটনে ক্লিক করে এখানে সংরক্ষণ করুন।</p>';
+    } else {
+      bmBox.innerHTML = '<h2>⭐ আপনার সংরক্ষিত বুকমার্ক</h2><div class="finder-grid">' +
+        stats.bookmarks.map(b => `<a class="finder-opt" href="${b.href}">⭐ <strong>${b.title}</strong></a>`).join('') +
+        '</div>';
+    }
+
+    // Tabs & Accordions
+    const activateTab = DTT.initTabs(document.getElementById('homeTabs'));
+    const urlTab = new URLSearchParams(location.search).get('tab');
+    if (urlTab && document.getElementById('panel-' + urlTab)) activateTab(urlTab, false);
+
+    document.querySelectorAll('.accordion-head').forEach(head => {
+      head.addEventListener('click', () => head.parentElement.classList.toggle('open'));
+    });
+  </script>
+</body>
+</html>
